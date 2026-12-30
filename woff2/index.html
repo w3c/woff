@@ -399,9 +399,9 @@
       or two (or more) bytes: [0x80, 0x3f]. An encoder must not allow this to happen and
       must produce shortest possible encoding. A decoder
       <span class="conform ua" id="conform-mustRejectInvalidBase128">
-      MUST reject the font file if it encounters a UintBase128-encoded value with
-      leading zeros (a value that starts with the byte 0x80), if UintBase128-encoded
-      sequence is longer than 5 bytes, or if a UintBase128-encoded value exceeds
+      MUST reject the font file if it encounters a UIntBase128-encoded value with
+      leading zeros (a value that starts with the byte 0x80), if a UIntBase128-encoded
+      sequence is longer than 5 bytes, or if a UIntBase128-encoded value exceeds
       2<sup>32</sup>-1</span>. The "C-like" pseudo-code describing how to read the
       UIntBase128 format is presented below:</p>
 
