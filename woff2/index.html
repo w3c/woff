@@ -1038,7 +1038,7 @@
 
     <li>For each point (i.e. nPoints times), read a number of point coordinate bytes
       from the glyph stream. The number of point coordinate bytes is a function of the
-      flag byte read in the previous step: for (flag &lt; 0x7f) in the range 0 to 83
+      flag byte read in the previous step: for (flag &amp; 0x7f) in the range 0 to 83
       inclusive, it is one byte. In the range 84 to 119 inclusive, it is two bytes.
       In the range 120 to 123 inclusive, it is three bytes, and in the range 124 to 127
       inclusive, it is four bytes. Decode these bytes according to the procedure
