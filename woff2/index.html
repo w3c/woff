@@ -798,7 +798,7 @@
     <p><span class="conform ff" id="conform-mustMatchUncompressedSize">The sum of the origLength
       (for non-transformed tables) and transformLength (for transformed tables) fields in the
       table directory MUST equal the size of the font data block after it has been decompressed
-      using [<cite><a href="#ref-Brotli">Brotli</a></cite>]</span>.If the size
+      using [<cite><a href="#ref-Brotli">Brotli</a></cite>]</span>. If the size
       of the decompressed font data block doesn't match the sum of lengths defined in the table
       directory as described above, <span class="conform ua" id="conform-mustBeInvalidated-FailSize">
       the WOFF2 file MUST NOT be loaded</span>.</p>
@@ -1478,7 +1478,7 @@
 
     <p>However, while in a WOFF 1 file the extended metadata block is stored with zlib compression,
       <span class="conform ff" id="conform-mustBeBrotliCompressedMetadata">in a WOFF2 file
-      the metadata MUST be stored compressed with [<cite><a href="#ref-Brotli">Brotli</a></cite>] as a separate stream, if present.</span>.
+      the metadata MUST be stored compressed with [<cite><a href="#ref-Brotli">Brotli</a></cite>] as a separate stream, if present.</span>
       The rationale of this change is to minimize the total number of byte-level compression
       algorithms needed to implement WOFF2, and also because Brotli is expected to achieve
       better compression ratios than zlib in most cases.
